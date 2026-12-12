@@ -1,0 +1,14 @@
+# Secrets
+.env
+*.env
+!.env.example
+
+# Data
+*.db
+*.db-journal
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/

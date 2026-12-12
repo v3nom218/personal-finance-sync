@@ -1,0 +1,8 @@
+services:
+  plaid-sync:
+    build: .
+    container_name: plaid-sync
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/data
